@@ -1,0 +1,20 @@
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Env files (keep secrets out of git)
+.env
+.env.*
+!.env.example
+
+# OS / tooling
+.python-version
+
+# Local videos / large binaries
+Ai coding.mov
